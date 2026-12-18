@@ -1,0 +1,25 @@
+{
+  "name": "header-audit",
+  "version": "1.0.0",
+  "description": "Command-line tool that checks a website's HTTP security headers and cookies and gives it a grade from A to F.",
+  "type": "module",
+  "bin": {
+    "header-audit": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "audit": "tsx src/cli.ts",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
+  }
+}
